@@ -13,7 +13,7 @@ const openAi = new OpenAI({
 )
 
 import { sendMessage } from './whpApi.js';
-import { handleMesage, mTest } from './gptWhatsapp.js';
+// import { handleMesage, mTest } from './gptWhatsapp.js';
 
 // Get the current year
 const currentYear = moment().format('YYYY');
@@ -654,16 +654,16 @@ app.post('/main', async (req, res) => {
     //     return;
     // }
     // console.log(req.params)
-    handleMesage(req.body.data)
+    // handleMesage(req.body.data)
     res.status(200).send({
         message:'test'
     }) 
   })
   
   app.post('/whp-test', async  (req, res) => {
-    const r = await mTest(req.body)
+    // const r = await mTest(req.body)
     res.status(200).send({
-        message:r
+        message: 'Endpoint temporarily disabled'
     }) 
   })
   
